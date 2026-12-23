@@ -1,0 +1,17 @@
+{
+  "id": "vlogs",
+  "title": "Vlogs",
+  "intro": "En YouTube comparto el backstage de mi vida, viajes y pasiones: vlogmas, días de trabajo como creadora de contenido y todo lo que no entra en un video corto.",
+  "channel": "https://www.youtube.com/@laritissera",
+  "button": "Ver el canal",
+  "videos": [
+    { "id": "Eb5inXjfbmE", "label": "Vlogmas 3 y 4", "title": "casi que pierdo el espíritu 🎄 charlita, deco navideña y backstage de crear contenido" },
+    { "id": "W8IyXCJFUXc", "label": "Vlogmas 2", "title": "un día como content creator en Córdoba, en busca del espíritu navideño" },
+    { "id": "go5v6Lcy5gw", "label": "Vlogmas 1", "title": "tu niño interior sabe cosas 🌠 mi primer vlogmas" },
+    { "id": "GPWPB7U-NrY", "label": "Lifestyle", "title": "así armo mis looks de playa y ¿volví a comer pizza? 💌" },
+    { "id": "yQdwt8TKV-Y", "label": "Vlog", "title": "así fue mi semana del día del amigo (laboral, emocional y súper personal)" },
+    { "id": "Bgf7ZW2foKo", "label": "Vlog", "title": "días conmigo: nuevos comienzos, una premiere y me convierto en reportera" },
+    { "id": "Je13a-UkAUs", "label": "Charla", "title": "por qué dejé el contenido de formato corto (y me abrí YouTube 💗)" },
+    { "id": "MUw3zzl7AN8", "label": "Backstage", "title": "lo que no se ve de crear contenido: sesión de fotos y mi primera vez en un estudio de música" }
+  ]
+}

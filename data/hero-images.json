@@ -1,30 +1,34 @@
 [
   {
-    "type": "photo",
+    "type": "video",
     "hue": 170,
-    "src": "",                                   
+    "src": "",
     "poster": "",
-    "caption": ""
+    "link": "https://www.youtube.com/watch?v=MUw3zzl7AN8",
+    "caption": "Lo que no se ve de crear contenido"
   },
   {
-    "type": "photo",
+    "type": "video",
     "hue": 24,
     "src": "",
     "poster": "",
-    "caption": ""
+    "link": "https://www.youtube.com/watch?v=GPWPB7U-NrY",
+    "caption": "Así armo mis looks de playa"
   },
   {
     "type": "video",
     "hue": 210,
     "src": "",
     "poster": "",
-    "caption": ""
+    "link": "https://www.youtube.com/watch?v=W8IyXCJFUXc",
+    "caption": "Un día como content creator en Córdoba"
   },
   {
-    "type": "photo",
+    "type": "video",
     "hue": 48,
     "src": "",
     "poster": "",
-    "caption": ""
+    "link": "https://www.youtube.com/watch?v=Bgf7ZW2foKo",
+    "caption": "Días conmigo: nuevos comienzos"
   }
 ]

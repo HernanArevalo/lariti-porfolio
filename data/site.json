@@ -1,32 +1,46 @@
 {
   "name": "Lari Tissera",
   "brand": "lariti.",
-  "title": "Lari Tissera, creadora de contenido UGC",
-  "tagline": "comunicadora de moda & lifestyle. creadora de contenido ugc",
+  "title": "Lari Tissera, creadora de contenido de moda & lifestyle",
+  "tagline": "comunicadora visual de moda & lifestyle · creadora de contenido ugc desde córdoba",
+  "description": "Lari Tissera (lariti.) es comunicadora visual y creadora de contenido UGC de moda, lifestyle y viajes desde Córdoba, Argentina. Fórmulas para vestirte, reseñas, eventos y colaboraciones con marcas.",
+  "location": "Córdoba, Argentina",
   "email": "sabrinalaratissera@gmail.com",
-  "marquee": ["Reseñas", "Unboxing", "Rutinas", "Anuncios", "Lifestyle", "Producto", "Tutoriales", "Antes y después"],
+  "marquee": ["Fórmulas para vestirte", "Outfits", "GRWM", "Reseñas", "Eventos", "Viajes", "Unboxing & haul", "Vlogs", "DIY", "Tips y tendencias"],
   "nav": [
     { "id": "ugc", "label": "UGC" },
     { "id": "marcas", "label": "Marcas" },
     { "id": "foto", "label": "Fotografía" },
     { "id": "viajes", "label": "Viajes" },
+    { "id": "vlogs", "label": "Vlogs" },
     { "id": "sobre-mi", "label": "Sobre mí" },
     { "id": "contacto", "label": "Contacto" }
   ],
   "about": {
-    "intro": "Creo contenido UGC en video y foto para marcas que quieren mostrarse con naturalidad.",
+    "intro": "Comunicadora visual y freelancer cordobesa que trabaja en moda. Si te gusta la moda, viajar, el arte o hacer mil cosas a la vez, quedate.",
+    "text": [
+      "Comparto fórmulas para vestirte, outfits para cada ocasión, experiencias, viajes y el backstage de crear contenido. Me encanta contar las cosas como son: con humor, opiniones sinceras y mucho detalle.",
+      "Trabajo con marcas de moda, belleza, gastronomía y turismo creando contenido que se siente real: desde coberturas de eventos y lanzamientos hasta reseñas, try-ons y series para redes."
+    ],
     "initials": "LT",
     "photo": "https://res.cloudinary.com/dabmixcta/image/upload/v1792601462/lariti-website/jjbilpebtr4kucai3aes.jpg",
     "details": [
       { "label": "Nombre", "value": "Lari Tissera" },
-      { "label": "Formatos", "value": "Video y foto" }
+      { "label": "Desde", "value": "Córdoba, Argentina" },
+      { "label": "Nicho", "value": "Moda, lifestyle y viajes" },
+      { "label": "Formatos", "value": "Reels, TikToks, fotos y vlogs" }
     ],
-    "work": ["Creación de contenido UGC", "Edición de video", "Fotografía de producto", "Guiones y conceptos"]
+    "work": ["Contenido UGC", "Styling y outfits", "Cobertura de eventos", "Reseñas de producto", "Contenido de viajes", "Fotografía", "Edición de video", "Vlogs para YouTube"],
+    "highlights": [
+      { "value": "+180 K", "label": "vistas en un solo post de TikTok" },
+      { "value": "+99 K", "label": "vistas en un video de inauguración gastronómica" },
+      { "value": "+700", "label": "videos publicados en TikTok" }
+    ]
   },
   "socials": [
-    { "name": "Instagram", "handle": "@laritissera", "url": "https://www.instagram.com/laritissera", "stats": [{ "value": 7130, "label": "seguidores" }, { "value": 961, "label": "publicaciones" }] },
-    { "name": "TikTok", "handle": "@lariti_", "url": "https://www.tiktok.com/@lariti_", "stats": [{ "value": 17900, "label": "seguidores" }, { "value": 735800, "label": "me gusta" }] },
-    { "name": "YouTube", "handle": "@laritissera", "url": "https://www.youtube.com/@laritissera", "stats": [{ "value": 104, "label": "suscriptores" }, { "value": 4, "label": "videos" }] }
+    { "name": "Instagram", "handle": "@laritissera", "url": "https://www.instagram.com/laritissera", "stats": [{ "value": 7186, "label": "seguidores" }, { "value": 981, "label": "publicaciones" }] },
+    { "name": "TikTok", "handle": "@lariti_", "url": "https://www.tiktok.com/@lariti_", "stats": [{ "value": 17900, "label": "seguidores" }, { "value": 820600, "label": "me gusta" }] },
+    { "name": "YouTube", "handle": "@laritissera", "url": "https://www.youtube.com/@laritissera", "note": "¡Empezando! :)", "stats": [{ "value": 114, "label": "suscriptores" }, { "value": 10, "label": "videos" }] }
   ],
-  "contact": { "title": "Hagamos algo juntos", "text": "Contame sobre tu marca y qué contenido necesitás. Te respondo con ideas y una propuesta.", "button": "Escribime" }
+  "contact": { "title": "Hagamos algo juntos", "text": "Contame sobre tu marca y qué contenido necesitás: UGC, cobertura de eventos, reseñas o una serie para redes. Te respondo con ideas y una propuesta.", "button": "Escribime" }
 }

@@ -4,11 +4,11 @@
     "y": 20,
     "w": 17,
     "ratio": 1.3,
-    "type": "photo",
+    "type": "video",
     "hue": 18,
     "src": "",
-    "poster": "",
-    "label": ""
+    "label": "Vlogmas: deco navideña y backstage",
+    "link": "https://www.youtube.com/watch?v=Eb5inXjfbmE"
   },
   {
     "x": 24,
@@ -26,11 +26,11 @@
     "y": 9,
     "w": 11,
     "ratio": 1,
-    "type": "photo",
+    "type": "video",
     "hue": 48,
     "src": "",
-    "poster": "",
-    "label": ""
+    "label": "Mi primer vlogmas",
+    "link": "https://www.youtube.com/watch?v=go5v6Lcy5gw"
   },
   {
     "x": 60,
@@ -48,11 +48,11 @@
     "y": 10,
     "w": 15,
     "ratio": 1.2,
-    "type": "photo",
+    "type": "video",
     "hue": 200,
     "src": "",
-    "poster": "",
-    "label": ""
+    "label": "Semana del día del amigo",
+    "link": "https://www.youtube.com/watch?v=yQdwt8TKV-Y"
   },
   {
     "x": 92,
@@ -62,8 +62,8 @@
     "type": "video",
     "hue": 40,
     "src": "",
-    "poster": "",
-    "label": ""
+    "label": "Por qué me abrí YouTube",
+    "link": "https://www.youtube.com/watch?v=Je13a-UkAUs"
   },
   {
     "x": 6,
@@ -106,8 +106,8 @@
     "type": "video",
     "hue": 16,
     "src": "",
-    "poster": "",
-    "label": ""
+    "label": "Días conmigo",
+    "link": "https://www.youtube.com/watch?v=Bgf7ZW2foKo"
   },
   {
     "x": 10,
@@ -118,7 +118,7 @@
     "hue": 44,
     "src": "https://player.mux.com/TTzLZfGIJN100tHo53ZbEeZ4YxhOeqLfbPb9LYTAmhhk?metadata-video-title=Outfit+check&video-title=Outfit+check",
     "poster": "https://res.cloudinary.com/dabmixcta/image/upload/v1792522727/lariti-website/portadas/zp3mpl4zqjexm9w3a7xx.png",
-    "label": ""
+    "label": "Outfit check"
   },
   {
     "x": 27,
@@ -129,7 +129,7 @@
     "hue": 190,
     "src": "https://player.mux.com/02ClCR5Zk7PRPRtJFlZsQjzPkEt2D8uoi7tAYiilCiv8?metadata-video-title=+GRWM&video-title=+GRWM",
     "poster": "https://res.cloudinary.com/dabmixcta/image/upload/v1792523204/lariti-website/portadas/e7je6vva5vrtpjnnnevd.png",
-    "label": ""
+    "label": "GRWM"
   },
   {
     "x": 45,
@@ -158,11 +158,11 @@
     "y": 77,
     "w": 16,
     "ratio": 1.25,
-    "type": "photo",
+    "type": "video",
     "hue": 46,
     "src": "",
-    "poster": "",
-    "label": ""
+    "label": "Sesión de fotos y estudio de música",
+    "link": "https://www.youtube.com/watch?v=MUw3zzl7AN8"
   },
   {
     "x": 93,
@@ -173,6 +173,6 @@
     "hue": 20,
     "src": "https://player.mux.com/Ce7uCWdH81pFWmID1tNbbEqQNeRAkNYvD1BqNLV1Hjc?metadata-video-title=+Sea+transici%C3%B3n&video-title=+Sea+transici%C3%B3n",
     "poster": "https://res.cloudinary.com/dabmixcta/image/upload/v1792522901/lariti-website/portadas/wxmhsafutthjfm1r75u2.png",
-    "label": ""
+    "label": "Transición de outfit"
   }
 ]

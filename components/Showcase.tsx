@@ -17,7 +17,7 @@ export default function Showcase({ id, title, intro, items }: Section) {
           const media = it.media && it.media.length ? it.media : [{}];
           const list: MediaItem[] = media.map((m, j) => ({
             ...m,
-            type: it.type,
+            type: m.type ?? it.type,
             hue: m.hue ?? (it.hue + j * 41) % 360,
             caption: `${it.brand}, ${it.title}` + (media.length > 1 ? ` (${j + 1} de ${media.length})` : ''),
           }));

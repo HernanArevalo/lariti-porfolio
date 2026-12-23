@@ -1,113 +1,97 @@
 {
   "title": "Viajes",
-  "intro": "Tutoriales, opiniones sinceras, servicios que recomiendo, experiencias y colaboraciones con destinos y marcas de turismo.",
-  "categories": [
-    "Tutoriales",
-    "Opiniones",
-    "Servicios recomendados",
-    "Experiencias pagas",
-    "Colaboraciones"
-  ],
+  "intro": "Tips, opiniones sinceras, lugares que recomiendo, experiencias y colaboraciones con marcas de turismo. Si vas a Río o Ilha Grande, acá está toda la data.",
+  "categories": ["Tips", "Opiniones", "Recomendaciones", "Experiencias", "Colaboraciones"],
   "items": [
     {
-      "category": "Tutoriales",
-      "destination": "Lisboa",
-      "title": "Cómo moverte sin auto",
-      "description": "Transporte público, tarjetas y apps explicadas paso a paso.",
-      "hue": 24,
-      "type": "video",
-      "src": "",
-      "poster": ""
-    },
-    {
-      "category": "Tutoriales",
-      "destination": "Cusco",
-      "title": "Qué llevar en la mochila",
-      "description": "Lista real de lo que sirve y lo que sobra para ocho días.",
-      "hue": 170,
-      "type": "photo",
-      "src": "",
-      "poster": ""
-    },
-    {
-      "category": "Opiniones",
-      "destination": "Mendoza",
-      "title": "Mi opinión sincera del hotel",
-      "description": "Qué estuvo bien, qué no y para quién lo recomiendo.",
-      "hue": 330,
-      "type": "video",
-      "src": "",
-      "poster": ""
-    },
-    {
-      "category": "Opiniones",
-      "destination": "Tulum",
-      "title": "¿Vale la pena el tour?",
-      "description": "Precio, duración y si lo volvería a hacer.",
-      "hue": 48,
-      "type": "photo",
-      "src": "",
-      "poster": ""
-    },
-    {
-      "category": "Servicios recomendados",
-      "destination": "Bariloche",
-      "title": "Alquiler de equipo de nieve",
-      "description": "Dónde alquilé, cuánto salió y cómo reservar a tiempo.",
-      "hue": 210,
-      "type": "photo",
-      "src": "",
-      "poster": ""
-    },
-    {
-      "category": "Servicios recomendados",
-      "destination": "Cualquier destino",
-      "title": "El seguro de viaje que uso",
-      "description": "Qué cubre y qué conviene revisar antes de contratar.",
+      "category": "Recomendaciones",
+      "destination": "Ilha Grande, Brasil",
+      "title": "Qué comer en Ilha Grande",
+      "description": "Respondiendo a mi comunidad: dónde comimos, qué probar y cuánto sale. Mi video de viajes más visto.",
       "hue": 150,
       "type": "video",
-      "src": "",
-      "poster": ""
+      "link": "https://www.tiktok.com/@lariti_/video/7535201097871363333"
     },
     {
-      "category": "Experiencias pagas",
-      "destination": "Iguazú",
-      "title": "Paseo en lancha",
-      "description": "Experiencia contada con detalle, contenido pago.",
-      "hue": 12,
+      "category": "Tips",
+      "destination": "Río de Janeiro",
+      "title": "Así armo mis outfits para Río",
+      "description": "Armado de valija para playa y ciudad, probándome y sacando foto de todo antes de viajar.",
+      "hue": 24,
       "type": "video",
-      "src": "",
-      "poster": ""
+      "link": "https://www.tiktok.com/@lariti_/video/7716768408351673620"
     },
     {
-      "category": "Experiencias pagas",
-      "destination": "Cartagena",
-      "title": "Día de playa en isla",
-      "description": "Cómo fue la jornada completa, contenido pago.",
+      "category": "Tips",
+      "destination": "Río de Janeiro",
+      "title": "¿Llueve tanto como dice el pronóstico?",
+      "description": "El clima real en Río y por qué no hay que asustarse con la app del tiempo.",
+      "hue": 205,
+      "type": "video",
+      "link": "https://www.tiktok.com/@lariti_/video/7703030986258304277"
+    },
+    {
+      "category": "Experiencias",
+      "destination": "Copacabana e Ipanema",
+      "title": "Recorriendo Río en monopatín",
+      "description": "La forma más linda de moverse por la costa e ir charlando todo el viaje.",
       "hue": 190,
-      "type": "photo",
-      "src": "",
-      "poster": ""
+      "type": "video",
+      "link": "https://www.tiktok.com/@lariti_/video/7703038263757425940"
     },
     {
-      "category": "Colaboraciones",
-      "destination": "Mar del Plata",
-      "title": "Estadía con Hotel Brisa",
-      "description": "Colaboración de tres videos y una serie de fotos.",
+      "category": "Opiniones",
+      "destination": "Tijuca, Río",
+      "title": "Comer al paso en Río",
+      "description": "Un día entero afuera: qué comimos, cuánto gastamos y por qué Tijuca es un poquito más caro.",
       "hue": 40,
       "type": "video",
-      "src": "",
-      "poster": ""
+      "link": "https://www.tiktok.com/@lariti_/video/7706397774752795924"
+    },
+    {
+      "category": "Opiniones",
+      "destination": "Aeropuerto",
+      "title": "Perfumes del free shop",
+      "description": "Probé lo que había en el free shop y te cuento cuáles valen la pena (spoiler: ni tan rico).",
+      "hue": 320,
+      "type": "video",
+      "link": "https://www.tiktok.com/@lariti_/video/7703691366148230421"
+    },
+    {
+      "category": "Experiencias",
+      "destination": "Río de Janeiro",
+      "title": "Visita al Cristo Redentor",
+      "description": "Uno de los clásicos de Río, contado a mi manera.",
+      "hue": 100,
+      "type": "video",
+      "link": "https://www.tiktok.com/@lariti_/video/7704869158843845908"
     },
     {
       "category": "Colaboraciones",
-      "destination": "Salta",
-      "title": "Campaña con Aerolínea Cielo",
-      "description": "Contenido para redes y anuncios del destino.",
-      "hue": 22,
+      "destination": "Río & Ilha Grande",
+      "title": "Journal Clubber con Club Chill",
+      "description": "Mini vacaciones con el kit playero de Club Chill: Jardín Botánico, Lapa, la Escalera Selarón y data imprescindible para tu próxima visita.",
+      "hue": 12,
       "type": "photo",
-      "src": "",
-      "poster": ""
+      "link": "https://www.instagram.com/p/DgOX4TSH3sZ/"
+    },
+    {
+      "category": "Experiencias",
+      "destination": "Buenos Aires",
+      "title": "El subte me hace sentir turista",
+      "description": "Escapada a Buenos Aires mirando la ciudad con ojos de viajera.",
+      "hue": 250,
+      "type": "video",
+      "link": "https://www.instagram.com/reel/DfLbf69uYMP/"
+    },
+    {
+      "category": "Recomendaciones",
+      "destination": "Los Reartes, Córdoba",
+      "title": "Desconexión en las sierras",
+      "description": "Un plan tranquilo en las Sierras de Córdoba para bajar un cambio sin irse lejos.",
+      "hue": 80,
+      "type": "video",
+      "link": "https://www.tiktok.com/@lariti_/video/7720087307927244052"
     }
   ]
 }

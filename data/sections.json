@@ -2,57 +2,91 @@
   {
     "id": "ugc",
     "title": "Contenido UGC",
-    "intro": "Videos que se sienten reales: reseñas, unboxings y rutinas filmadas en casa, listos para anuncios y redes.",
+    "intro": "Videos que se sienten reales: reseñas sinceras, try-ons, GRWM y degustaciones filmadas por mí, listos para anuncios y redes.",
     "items": [
       {
-        "brand": "Aurora Skincare",
-        "title": "Rutina de noche",
-        "description": "Reseña en primera persona de una rutina de tres pasos, con textura y resultados a la vista.",
+        "brand": "Bend",
+        "title": "Degustación",
+        "description": "Probando la carta en primera persona: reacciones reales, detalle de cada plato y recomendación final.",
         "tags": [
           "Video 9:16",
-          "30 s",
-          "Reseña"
+          "Gastronomía",
+          "Degustación"
         ],
         "type": "video",
         "hue": 150,
         "media": [
           {
-            "src": "",
-            "poster": ""
-          },
-          {
-            "src": "",
-            "poster": ""
-          },
-          {
-            "src": "",
-            "poster": ""
-          },
-          {
-            "src": "",
-            "poster": ""
-          },
-          {
-            "src": "",
-            "poster": ""
+            "src": "https://player.mux.com/zU3FZrWzb003QCaR9FzHYcYVnOcyUM01aeSpcTIvIBFMg?metadata-video-title=Bend+degustaci%C3%B3n&video-title=Bend+degustaci%C3%B3n",
+            "poster": "https://res.cloudinary.com/dabmixcta/image/upload/v1792284266/lariti-website/jhmebmhss6qrkfdu0ubb.png"
           }
         ]
       },
       {
-        "brand": "Casa Nube",
-        "title": "Unboxing de hogar",
-        "description": "Apertura de pedido y primeras impresiones, con voz en off natural.",
+        "brand": "Espacio Wineem",
+        "title": "Mis dos skins de verano",
+        "description": "Try-on de dos conjuntos deportivos para el calor: calce, tela y movimiento mostrados en uso real.",
         "tags": [
-          "Video 9:16",
-          "45 s",
-          "Unboxing"
+          "Reel 9:16",
+          "Try-on",
+          "Activewear"
         ],
         "type": "video",
-        "hue": 35,
+        "hue": 190,
         "media": [
           {
-            "src": "",
-            "poster": ""
+            "link": "https://www.instagram.com/reel/DhOsQBHuHS1/"
+          }
+        ]
+      },
+      {
+        "brand": "Reseña de perfumes",
+        "title": "Probando Angel Nova",
+        "description": "Serie de reseñas respondiendo a mi comunidad: primeras impresiones, duración y comparación con otros perfumes. La más vista superó las 18 K reproducciones.",
+        "tags": [
+          "TikTok 9:16",
+          "Serie",
+          "Reseña",
+          "+18 K vistas"
+        ],
+        "type": "video",
+        "hue": 330,
+        "media": [
+          {
+            "link": "https://www.tiktok.com/@lariti_/video/7708827247842495764"
+          },
+          {
+            "link": "https://www.tiktok.com/@lariti_/video/7708838606034455829"
+          },
+          {
+            "link": "https://www.tiktok.com/@lariti_/video/7708822512536177926"
+          }
+        ]
+      },
+      {
+        "brand": "Formatos que funcionan",
+        "title": "GRWM, outfit check y transiciones",
+        "description": "Los formatos que más uso para mostrar producto: prepararse conmigo, chequeo de outfit y transiciones con ritmo.",
+        "tags": [
+          "Video 9:16",
+          "GRWM",
+          "Outfit check",
+          "Transición"
+        ],
+        "type": "video",
+        "hue": 44,
+        "media": [
+          {
+            "src": "https://player.mux.com/02ClCR5Zk7PRPRtJFlZsQjzPkEt2D8uoi7tAYiilCiv8?metadata-video-title=+GRWM&video-title=+GRWM",
+            "poster": "https://res.cloudinary.com/dabmixcta/image/upload/v1792523204/lariti-website/portadas/e7je6vva5vrtpjnnnevd.png"
+          },
+          {
+            "src": "https://player.mux.com/TTzLZfGIJN100tHo53ZbEeZ4YxhOeqLfbPb9LYTAmhhk?metadata-video-title=Outfit+check&video-title=Outfit+check",
+            "poster": "https://res.cloudinary.com/dabmixcta/image/upload/v1792522727/lariti-website/portadas/zp3mpl4zqjexm9w3a7xx.png"
+          },
+          {
+            "src": "https://player.mux.com/Ce7uCWdH81pFWmID1tNbbEqQNeRAkNYvD1BqNLV1Hjc?metadata-video-title=+Sea+transici%C3%B3n&video-title=+Sea+transici%C3%B3n",
+            "poster": "https://res.cloudinary.com/dabmixcta/image/upload/v1792522901/lariti-website/portadas/wxmhsafutthjfm1r75u2.png"
           }
         ]
       }
@@ -61,53 +95,89 @@
   {
     "id": "marcas",
     "title": "Contenido para marcas",
-    "intro": "Piezas pensadas para campañas: guion, edición y formatos listos para cada plataforma.",
+    "intro": "Colaboraciones con marcas de moda, belleza y gastronomía: eventos, lanzamientos y campañas pensadas para cada plataforma.",
     "items": [
       {
-        "brand": "Mate & Co.",
-        "title": "Campaña de lanzamiento",
-        "description": "Serie de tres cortos para anuncios pagos, con gancho en los primeros segundos.",
+        "brand": "Victoria's Secret Argentina",
+        "title": "Apertura en Nuevocentro",
+        "description": "Cobertura del lanzamiento del local en Nuevocentro Shopping: outfit pink girly, recorrido por el local y la experiencia en los probadores, en Instagram y TikTok.",
         "tags": [
-          "Video 9:16",
-          "15 s",
-          "Anuncio"
+          "Evento",
+          "Cobertura",
+          "Reel + TikTok"
+        ],
+        "type": "video",
+        "hue": 340,
+        "media": [
+          {
+            "link": "https://www.tiktok.com/@lariti_/video/7710444508810349845"
+          },
+          {
+            "link": "https://www.instagram.com/p/Df_Q8vBDbXf/",
+            "type": "photo"
+          },
+          {
+            "link": "https://www.tiktok.com/@lariti_/video/7710464076018666772"
+          },
+          {
+            "link": "https://www.tiktok.com/@lariti_/video/7710589050230426901"
+          }
+        ]
+      },
+      {
+        "brand": "Amara",
+        "title": "Misión casorio",
+        "description": "La búsqueda del vestido de fiesta ideal para un casamiento: recorrida por el local, pruebas y la elección final, invitando a la comunidad a apostar por su favorito.",
+        "tags": [
+          "Reel 9:16",
+          "Moda de fiesta",
+          "Serie"
+        ],
+        "type": "video",
+        "hue": 270,
+        "media": [
+          {
+            "link": "https://www.instagram.com/reel/Dfa7dNWNRvy/"
+          },
+          {
+            "link": "https://www.instagram.com/reel/DgAl94_uD-m/"
+          }
+        ]
+      },
+      {
+        "brand": "Pizzería Don Luis",
+        "title": "Inauguración en Nueva Córdoba",
+        "description": "Visita al nuevo local con outfit incluido: producto, ambiente y por qué vale la pena la parada. Uno de mis videos más vistos.",
+        "tags": [
+          "TikTok 9:16",
+          "Gastronomía",
+          "+99 K vistas"
         ],
         "type": "video",
         "hue": 12,
         "media": [
           {
-            "src": "",
-            "poster": ""
-          },
-          {
-            "src": "",
-            "poster": ""
-          },
-          {
-            "src": "",
-            "poster": ""
-          },
-          {
-            "src": "",
-            "poster": ""
+            "link": "https://www.tiktok.com/@lariti_/video/7707313832934542612"
           }
         ]
       },
       {
-        "brand": "Brisa Sport",
-        "title": "Entrenamiento en casa",
-        "description": "Producto en uso con ritmo ágil, subtítulos y cierre con llamado a la acción.",
+        "brand": "Macu",
+        "title": "2x1 en la feria de botas",
+        "description": "Plan con amigas para la feria de Macu en Nueva Córdoba, con promo 2x1 y sorteo para etiquetar a tu +1.",
         "tags": [
-          "Video 9:16",
-          "20 s",
-          "Campaña"
+          "Reel + TikTok",
+          "Promo",
+          "Calzado"
         ],
         "type": "video",
-        "hue": 200,
+        "hue": 30,
         "media": [
           {
-            "src": "",
-            "poster": ""
+            "link": "https://www.instagram.com/reel/Dg0P0N0OgLb/"
+          },
+          {
+            "link": "https://www.tiktok.com/@lariti_/video/7718074443507010836"
           }
         ]
       }
@@ -115,62 +185,72 @@
   },
   {
     "id": "foto",
-    "title": "Fotografía",
-    "intro": "Producto en uso, estilo de vida y detalles para tienda online y redes.",
+    "title": "Fotografía y styling",
+    "intro": "Looks armados y fotografiados por mí: styling, producto en uso y fotos para feed y tienda online.",
     "items": [
       {
-        "brand": "Aurora Skincare",
-        "title": "Producto y luz natural",
-        "description": "Set de fotos de producto sobre fondo neutro y en mano, para tienda y feed.",
+        "brand": "Fórmulas para vestirte",
+        "title": "Mi serie de outfits",
+        "description": "Combinaciones de color, prendas clave y cómo repetir un look sin que se note. La serie que da nombre a mi perfil.",
         "tags": [
           "Foto 4:5",
-          "12 imágenes",
-          "Producto"
+          "Styling",
+          "Serie"
         ],
         "type": "photo",
         "hue": 170,
         "media": [
           {
-            "src": "",
-            "poster": ""
+            "src": "https://res.cloudinary.com/dabmixcta/image/upload/v1792524538/lariti-website/vxxmgsxpwbuhcr8xph7n.webp"
           },
           {
-            "src": "",
-            "poster": ""
+            "src": "https://res.cloudinary.com/dabmixcta/image/upload/v1792602107/lariti-website/twpofog42yatwu9vrkfw.jpg"
           },
           {
-            "src": "",
-            "poster": ""
+            "src": "https://res.cloudinary.com/dabmixcta/image/upload/v1792601472/lariti-website/cem5ocuh36hppnjgcldr.jpg"
           },
           {
-            "src": "",
-            "poster": ""
+            "src": "https://res.cloudinary.com/dabmixcta/image/upload/v1792601453/lariti-website/ysaxolxn3h3qh0rzgolf.jpg"
           },
           {
-            "src": "",
-            "poster": ""
+            "src": "https://res.cloudinary.com/dabmixcta/image/upload/v1792524519/lariti-website/olfsuwyjrurgjgl9vuul.webp"
           },
           {
-            "src": "",
-            "poster": ""
+            "src": "https://res.cloudinary.com/dabmixcta/image/upload/v1792601462/lariti-website/yl1qwdrwk2i2p2px8xlu.jpg"
           }
         ]
       },
       {
-        "brand": "Casa Nube",
-        "title": "Estilo de vida",
-        "description": "Fotos del producto integrado en el hogar, con escenas cálidas y reales.",
+        "brand": "Las Pepas × Patio Olmos",
+        "title": "Te viste tu marca favorita",
+        "description": "Look completo de Las Pepas con styling propio, fotografiado en Patio Olmos Shopping.",
         "tags": [
           "Foto 4:5",
-          "8 imágenes",
-          "Lifestyle"
+          "Styling propio",
+          "Shopping"
         ],
         "type": "photo",
-        "hue": 48,
+        "hue": 0,
         "media": [
           {
-            "src": "",
-            "poster": ""
+            "link": "https://www.instagram.com/p/Ddp7NieDcJ8/"
+          }
+        ]
+      },
+      {
+        "brand": "Miss Tienda",
+        "title": "Look en Ipanema",
+        "description": "Sacando a pasear la colección por Río de Janeiro: fotos de outfit en locación para feed.",
+        "tags": [
+          "Foto 4:5",
+          "Locación",
+          "Moda de verano"
+        ],
+        "type": "photo",
+        "hue": 60,
+        "media": [
+          {
+            "link": "https://www.instagram.com/p/DfKqhN6CdCN/"
           }
         ]
       }
